@@ -1,23 +1,22 @@
-# Ignore raw FASTQ and BAM files
-*.fastq
-*.fastq.gz
-*.bam
-*.sam
+# Ignore raw sequencing data
+fastq/
+trimmed/
+alignments/
 
-# Ignore intermediate trimming logs
-*.html
-*.json
+# Ignore reference genome and index files (large!)
+reference/*.fna
+reference/*.gff
+reference/*.ht2
+reference/*.bt2
 
-# Ignore large alignment indexes
-*.bt2
-*.bwt
-*.sa
-*.amb
-*.ann
-*.pac
+# Ignore zipped FastQC outputs
+fastqc_reports/*.zip
 
-# Keep counts and summary
+# Ignore intermediate log files
+*.log
+*.tmp
+
+# Keep only summary results
 !counts.txt
 !counts.txt.summary
-!*.R
 !README.md
