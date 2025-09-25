@@ -1,0 +1,15 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR20959676_1	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959676_1_fastqc.zip
+FastQC	all_sections	SRR20959676_2	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959676_2_fastqc.zip
+FastQC	all_sections	SRR20959677_1	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959677_1_fastqc.zip
+FastQC	all_sections	SRR20959677_2	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959677_2_fastqc.zip
+FastQC	all_sections	SRR20959678_1	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959678_1_fastqc.zip
+FastQC	all_sections	SRR20959678_2	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959678_2_fastqc.zip
+FastQC	all_sections	SRR20959679_1	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959679_1_fastqc.zip
+FastQC	all_sections	SRR20959679_2	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959679_2_fastqc.zip
+FastQC	all_sections	SRR20959680_1	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959680_1_fastqc.zip
+FastQC	all_sections	SRR20959680_2	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959680_2_fastqc.zip
+FastQC	all_sections	SRR20959681_1	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959681_1_fastqc.zip
+FastQC	all_sections	SRR20959681_2	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959681_2_fastqc.zip
+FastQC	all_sections	SRR20959682_1	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959682_1_fastqc.zip
+FastQC	all_sections	SRR20959682_2	/home/richard/lloyd/HackBio_PJI/fastqc_reports/SRR20959682_2_fastqc.zip

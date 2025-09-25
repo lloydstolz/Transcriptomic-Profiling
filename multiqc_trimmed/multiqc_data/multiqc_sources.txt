@@ -1,0 +1,8 @@
+Module	Section	Sample Name	Source
+fastp	all_sections	SRR20959676_1	/home/richard/lloyd/HackBio_PJI/trimmed/SRR20959676_fastp.json
+fastp	all_sections	SRR20959677_1	/home/richard/lloyd/HackBio_PJI/trimmed/SRR20959677_fastp.json
+fastp	all_sections	SRR20959678_1	/home/richard/lloyd/HackBio_PJI/trimmed/SRR20959678_fastp.json
+fastp	all_sections	SRR20959679_1	/home/richard/lloyd/HackBio_PJI/trimmed/SRR20959679_fastp.json
+fastp	all_sections	SRR20959680_1	/home/richard/lloyd/HackBio_PJI/trimmed/SRR20959680_fastp.json
+fastp	all_sections	SRR20959681_1	/home/richard/lloyd/HackBio_PJI/trimmed/SRR20959681_fastp.json
+fastp	all_sections	SRR20959682_1	/home/richard/lloyd/HackBio_PJI/trimmed/SRR20959682_fastp.json

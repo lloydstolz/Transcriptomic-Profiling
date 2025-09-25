@@ -1,0 +1,15 @@
+Status	alignments/SRR20959676_sorted.bam	alignments/SRR20959677_sorted.bam	alignments/SRR20959678_sorted.bam	alignments/SRR20959679_sorted.bam	alignments/SRR20959680_sorted.bam	alignments/SRR20959681_sorted.bam	alignments/SRR20959682_sorted.bam
+Assigned	1691644	363123	679799	1268854	936604	652356	2530523
+Unassigned_Unmapped	1415935	380510	2085050	764179	752824	499365	889373
+Unassigned_Read_Type	0	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0	0
+Unassigned_MultiMapping	469539	191076	423325	299541	475148	231045	563663
+Unassigned_Secondary	0	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0	0
+Unassigned_NoFeatures	18549247	13727517	20385007	12416365	12125031	13876321	11237238
+Unassigned_Overlapping_Length	0	0	0	0	0	0	0
+Unassigned_Ambiguity	27853	8022	16311	23847	19484	14373	56318

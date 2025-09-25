@@ -1,0 +1,23 @@
+# Ignore raw FASTQ and BAM files
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+
+# Ignore intermediate trimming logs
+*.html
+*.json
+
+# Ignore large alignment indexes
+*.bt2
+*.bwt
+*.sa
+*.amb
+*.ann
+*.pac
+
+# Keep counts and summary
+!counts.txt
+!counts.txt.summary
+!*.R
+!README.md
